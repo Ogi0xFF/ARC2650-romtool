@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arc2650-romtool"
+version = "0.1.0"
+description = "Arcadia 2650 ROM editor, disassembler and execution analysis tool"
+readme = "README.md"
+requires-python = ">=3.14"
+authors = [{name = "Ogi0xFF"}]
+license = "GPL-2.0-or-later"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = ["arc2650>=0.1.0", "pygame-ce>=2.5.6,<3"]
+
+[project.urls]
+Repository = "https://github.com/Ogi0xFF/ARC2650-romtool"
+Issues = "https://github.com/Ogi0xFF/ARC2650-romtool/issues"
+
+[project.scripts]
+arc2650-romtool = "arc2650_romtool.app:main"
+
+[tool.setuptools.packages.find]
+include = ["arc2650_romtool*"]

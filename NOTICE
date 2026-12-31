@@ -1,0 +1,18 @@
+ARC2650-ROMTool
+
+Copyright (c) 2026 Ogi0xFF (original ARC2650-ROMTool contributions)
+
+Source code, documentation and project screenshots are licensed under
+GPL-2.0-or-later. See LICENSE.
+
+ARC2650 is a separate dependency and retains its own licensing and
+copyright notices.
+https://github.com/Ogi0xFF/ARC2650
+
+The screenshots use the double_klondike sample generated with
+ARC2650-pycompiler. See the compiler's LICENSE-EXAMPLES (CC0 1.0)
+and LICENSE-EXCEPTION for the sample and generated output.
+https://github.com/Ogi0xFF/ARC2650-pycompiler
+
+Other cartridge ROMs and their contents remain subject to their
+respective rights holders' terms.

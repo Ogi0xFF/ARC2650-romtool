@@ -1,0 +1,4 @@
+include run.sh
+recursive-include tests *.py
+recursive-include images *.png
+prune local_verification
